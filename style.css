@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    color: #333;
+}
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    line-height: 1.6;
+    background-color: #f5f7fa;
+}
+
+h1 {
+    color: #1f2937;
+    font-size: 48px;
+}
+
+h2 {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+a {
+    text-decoration: none;
+}
